@@ -5,3 +5,7 @@ BINDIR := $(DESTDIR)$(PREFIX)/bin
 install:
 	install -d "$(BINDIR)"
 	install -m 755 bin/gen2 bin/Gen2 bin/GEN2 "$(BINDIR)"
+
+
+.PHONY: db
+db: ; @cat -- README.md
